@@ -1,5 +1,21 @@
-node_modules
-.next
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds & caches
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+
+# Environment
 .env
-.env.local
+.env*.local
+
+# Logs & OS
 *.log
+.DS_Store
+Thumbs.db
